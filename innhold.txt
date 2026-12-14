@@ -1,5 +1,16 @@
 ---
-
+typer nettverk
+world wide web
+tcp/ip
+hvem styrer nettet? isoc icann
+tor/onion?
+pakkesvitsjing?
+hva trenger vi nettet til?
+historie
+organisering
+sjøkabler
+kanskje en interaktiv modell av internett?
+domener og hvem som eier og kontrollerer dem
 
 ---
 nettverk av nettverk
