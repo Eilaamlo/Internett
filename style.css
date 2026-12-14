@@ -12,4 +12,15 @@ body{
 }
 h1{
   color: white;
+  background-color: darkslateblue;
+  padding: 1rem 2rem;
+  width: fit-content;
+  font-size: 70px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.overskrift{
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
 }
