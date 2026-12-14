@@ -7,10 +7,22 @@ img {
   max-width: 100%;
 }
 body{
-  background-color: black;
+  background-color: rgb(4, 4, 34);
+  font-family: "Oswald", sans-serif;
 }
 h1{
   color: white;
+   background-color: darkslateblue;
+  padding: 1rem 2rem;
+  width: fit-content;
+  font-size: 70px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.overskrift{
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
 }
 
 .w3 {
@@ -37,4 +49,3 @@ h1{
   width: 100%;
   height: 15vh;
   background-color: linear-gradient;
-}
