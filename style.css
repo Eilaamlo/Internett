@@ -51,5 +51,10 @@ h1{
   background-color: linear-gradient;
 }
 .img-section{
-  max-width: 100%;
+  height: 100vh;
+  background-image: url(bilder/jorda.jpeg);
+  width: 100%;
+  display: flex;
+  background-size: cover;
+
 }
