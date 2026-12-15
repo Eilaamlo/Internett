@@ -15,5 +15,6 @@ domener og hvem som eier og kontrollerer dem
 ---
 nettverk av nettverk
 Internett er en teknologi som muliggjør overføring av data.
+hvordan fungerer nettverk
 
 ---
